@@ -7,7 +7,8 @@
 | 笔记 | 适用场景 |
 | --- | --- |
 | [机械革命笔记本：修复双屏 ICC 校色文件关联](./Mechrevo%20LAPTOP%20ICC%20Profile%20Repair/README.md) | 外接显示器设为主屏后，电竞控制台把内屏的出厂校色文件关联到了外屏，或内屏校色文件丢失。 |
-| [美图秀秀：清理右键菜单和「打开方式」](./Meitu%20XiuXiu%20Shell%20Cleaner/README.md) | 想保留美图秀秀主程序，移除美图看看和资源管理器里的美图入口。 |
+| [美图秀秀：清理右键菜单和「打开方式」](./Meitu%20XiuXiu%20Shell%20Cleanup/README.md) | 想保留美图秀秀主程序，移除美图看看和资源管理器里的美图入口。 |
+| [Microsoft Edge：排查 Pinpoint 媒体控件实验引起的 CPU 高占用](./Disable%20Microsoft%20Edge%20Pinpoint/README.md) | 访问音视频网站后，Edge 浏览器主进程持续占用 CPU，切换标签页后占用仍不下降。 |
 
 运行脚本前，请先核对笔记中的系统环境和软件版本。脚本都支持只读检查，确认问题后再执行清理或修复。
 

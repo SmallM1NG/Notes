@@ -4,10 +4,10 @@
 
 ## 1. 只读检查
 
-在[清理脚本](./Meitu%20XiuXiu%20Shell%20Cleaner.ps1)所在目录打开 64 位 Windows PowerShell。以下命令中的 `-ExecutionPolicy Bypass` 只对本次启动的 PowerShell 进程生效。
+在[清理脚本](./Meitu%20XiuXiu%20Shell%20Cleanup.ps1)所在目录打开 64 位 Windows PowerShell。以下命令中的 `-ExecutionPolicy Bypass` 只对本次启动的 PowerShell 进程生效。
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleaner.ps1' -Mode Inspect
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleanup.ps1' -Mode Inspect
 ```
 
 核对 `InstallRoot`：这个目录下应同时有启动器 `XiuXiu.exe` 和版本目录 `7.9.1.5`。如果没找到安装记录、找到多份或路径不对，在 `Inspect` 和 `Clean` 命令末尾加上 `-InstallRoot '实际安装根目录'`，重新检查后再清理。
@@ -28,13 +28,13 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cl
 默认保留旧版目录：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleaner.ps1' -Mode Clean
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleanup.ps1' -Mode Clean
 ```
 
 如果还要删除整个 `7.9.0.1` 目录，先确认里面没有要保留的文件，再改用：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleaner.ps1' -Mode Clean -RemoveOld7901
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleanup.ps1' -Mode Clean -RemoveOld7901
 ```
 
 ## 3. 重新启动并验证
@@ -47,7 +47,7 @@ Start-Process "$root\XiuXiu.exe" -WorkingDirectory $root
 Start-Sleep -Seconds 30
 $editor = Get-Process XiuXiu | Where-Object Path -eq "$root\7.9.1.5\XiuXiu.exe"
 $editor | Select-Object MainWindowTitle, Responding, Path
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleaner.ps1' -Mode Inspect -InstallRoot $root
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Meitu XiuXiu Shell Cleanup.ps1' -Mode Inspect -InstallRoot $root
 ```
 
 预期主窗口标题为“美图秀秀”，`Responding` 为 `True`。检查结果应为：
