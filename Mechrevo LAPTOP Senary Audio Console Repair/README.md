@@ -1,8 +1,10 @@
 # 机械革命笔记本：恢复 Senary 声卡控制台 Audio Console
 
-重装 Windows 后，设备管理器里的 Senary 声卡状态正常，想调 3.5 mm 插孔时却找不到原来的控制台。它在开始菜单里叫 **Audio Console**，在[微软商店](https://apps.microsoft.com/detail/9nlfx0dn7v4p?hl=zh-CN&gl=CN)里叫 **SenarySmartAudio**。调音效和均衡器用的 Nahimic 是另一个应用。
+重装 Windows 后，设备管理器里的 Senary 声卡状态正常，想调 3.5 mm 插孔时却找不到原来的控制台。它在开始菜单里叫 **Audio Console**，在[微软商店](https://apps.microsoft.com/detail/9nlfx0dn7v4p?hl=zh-CN&gl=CN)里叫 **SenarySmartAudio**。
 
 这台极光 X 的声卡驱动比官网提供的还新，但商店安装时提示「缺少必需的驱动程序」。最后只装了原厂声卡包里的控制台，保留了现有驱动。
+
+> **Nahimic（纳米音效）** 可以直接从[微软商店](https://apps.microsoft.com/detail/9n36ppmp8s23?hl=zh-CN&gl=CN)安装。这台电脑的 Windows 音频进程（`audiodg.exe`）曾多次崩溃，可能与缺少这个应用有关，但尚未证实。
 
 ## 1. 只读检查
 
@@ -77,7 +79,7 @@ Get-AppxProvisionedPackage -Online |
 | `2.45.47.0`（当时商店要求最低的一版） | `3.48.99.1000` | 不满足 |
 | `3.38.0.0`（当时商店最新版） | `4.66.0.1000` | 不满足 |
 
-当时商店列出的 25 个 x64 正式包都不适用，Windows 更新也没有为这台机器提供新版声卡驱动。换回官网的 `3.48.30.14` 仍然达不到商店的要求。安装原厂控制台后，系统预配和当前账户注册都成功了，`Senary Audio` 仍为 `3.48.62.11`，`Nahimic APO 4` 仍为 `5.0.7.0`。
+当时商店列出的 25 个 x64 正式包都不适用，Windows 更新也没有为这台机器提供新版声卡驱动。换回官网的 `3.48.30.14` 仍然达不到商店的要求。安装原厂控制台后，系统预配和当前账户注册都成功了，`Senary Audio` 仍为 `3.48.62.11`。
 
 ## 随仓库提供的文件和校验方法
 
