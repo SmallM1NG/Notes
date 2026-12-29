@@ -13,6 +13,8 @@
 | [Windows：WinNAT 默认划走的端口让本机服务起不来](./Windows%20NAT%20Dynamic%20Port%20Exclusion/README.md) | 本机服务绑定固定端口失败，`netstat` 看不到占用进程，端口落在 WinNAT 划出的 TCP 排除段里。 |
 | [VRChat Creator Companion：阻止 VCC 扫描编辑器时弹出 Unity Hub](./VCC%20Unity%20Hub%20Popup%20Fix/README.md) | 启动 VCC、刷新项目或切换设置页面时，Unity Hub 主窗口反复弹出。 |
 | [ChatGPT 桌面版：让 Codex 使用系统代理](./ChatGPT%20Desktop%20System%20Proxy/README.md) | 开了系统代理，网页版能正常聊天，桌面版发消息却反复提示「正在重新连接」。 |
+| [Visual Studio Code：迁移扩展安装目录](./VS%20Code%20Extensions%20Migration/README.md) | 想把已安装的 VS Code 扩展移出系统盘，以后新装的扩展也放到新目录。 |
+| [PyCharm：迁移缓存和日志目录](./PyCharm%20Cache%20Migration/README.md) | 想把 PyCharm 的缓存、索引和日志移到其他盘，同时保留本地历史记录。 |
 
 运行脚本前，请先核对笔记中的系统环境和软件版本。仓库里的 PowerShell 脚本都支持只读检查，确认问题后再执行清理或修复。
 
